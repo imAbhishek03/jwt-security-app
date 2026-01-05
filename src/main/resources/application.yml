@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: jwt-security-app
+
+  profiles:
+    active: prod
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8080
+# ===============================
+# = JWT Common Configuration
+# ===============================
+jwt:
+  expiration: 3600000   # 1 hour in milliseconds
